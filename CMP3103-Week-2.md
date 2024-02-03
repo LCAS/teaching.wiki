@@ -10,12 +10,15 @@
 ## Preparation
 
 Make sure you have fully understood and completed the Week 1 task! All steps to get started with the virtual environment are described in [[Using the Docker Image]], and the steps are also in the Panopto Workshop recording of last week. 
-To start the simulation, see last week's tutorial at [[first-turtlebot-tutorial]]. 
+A quick reminder on how to start the simulation:
+1. start the simulation with this command: `ros2 launch uol_tidybot tidybot.launch.py`
+1. start a simple keyboard teleoperator (in another terminal!): `ros2 run teleop_twist_keyboard teleop_twist_keyboard`
 
-## Mini Tasks of week 2:
+## Mini Tasks of Week 2:
 
 ### Task 1: Make your robot move using the command line:
-1. Run `ros2 topic list` and consider what you see. Also, try `ros2 topic echo /odom` and move in simulation using the keyop from last week. What do you see?
+1. Start up your simulation
+1. Run `ros2 topic list` and consider what you see. Also, try `ros2 topic echo /odom` and move in simulation using the teleop from last week. What do you see?
 1. use `ros2 topic pub` to make the robot move! Try to develop the following command using the `Tab` key for auto-completion (do not directly copy this, as it will not work, make sure you read some of the documentation on ros2 topic commands or search this up yourself!): 
 
       ```
@@ -30,19 +33,18 @@ To start the simulation, see last week's tutorial at [[first-turtlebot-tutorial]
       ```
       Find out what `-r 10` does here! Remember `ros2 topic pub -h` shows the command documentation
     (You can stop this command by hitting `[Ctrl]-C` on your keyboard!)
-1. Watch your turtlebot move. Reflect what is happening. Try to make it go around in a circle (with about 0.5m radius) smoothly by modifying the above command.
+1. Watch your Limo robot move. Reflect what is happening. 
+1. Try to make it go around in a circle (with about 0.5m radius) smoothly by modifying the above command.
 
 
 ### Task 2: Python programming
 
 1. Read this tutorial on [how to create a publisher in python](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html). Remember that we want to publish a `geometry_msgs/Twist` to `/cmd_vel` like we did above!
-1. Time to code our first Python program using ROS: The goal is (again) to have the turtlebot first go around in a circle of about 0.5m radius, this time from the Python program! 
-    * In the simulation, you just run the simulation as before, and then your code in VS Code or from the command line.
-1. Now consider how you could implement a behaviour that takes the robot forward if there is more than 50cm space in front of it but make it turn to the left, if there isn’t enough space. This requires you to interpret the data from, e.g., the laser scanner and modify the Twist you publish depending on the data in the Laser scan.
-1. **Optional:** When you have accomplished this, the next challenge for you is to make it go in the shape of a square of 1m length each side.
-
-### Task 3 (optional): Upload your source code to github (or another online repository)
-Read [[Git and GitHub]], and try it out also in the VSCode instance in your virtual desktop
+1. Time to code our first Python program using ROS2: The goal is (again) to have the robot first go around in a circle of about 0.5m radius, this time from the Python program! 
+    * You just run the simulation as before, and then run your Python code directly in VS Code or from the command line. 
+    * **optional:** If you are keen to learn already more about ROS2, you *can* create a proper ROS2 package, read [this tutorial](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html). It is okay NOT to create a package for now and focus on a single Python script and simply executing it.
+1. Now consider how you could implement a behaviour that takes the robot forward if there is more than 50cm space in front of it but makes it turn to the left, if there isn’t enough space. This requires you to interpret the data from, e.g., the laser scanner and modify the Twist you publish depending on the data in the Laser scan.
+1. **optional:** When you have accomplished this, the next challenge for you is to make it go in the shape of a square of 1m length on each side.
 
 ## Background that may help you
 

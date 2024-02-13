@@ -2,12 +2,12 @@
 
 **Make sure you keep all your code you develop in the workshops and also note down any commands you used (create a `README.md` file for your notes). You will need this again as you go along in this module.**
 
-In the lecture, you have been introduced to ways to conduct image processing in Python using [OpenCV](http://www.opencv.org/). In this workshop, you shall learn how to.
+In the lecture, you have been introduced to ways to conduct image processing in Python using [OpenCV](http://www.opencv.org/). In this workshop, you shall learn how to use it practically.
 
 1. retrieve images from ROS topics
 1. convert images into the OpenCV format
 1. perform image processing operations on the image
-1. (optionally) command the robot based on your image processing output
+1. command the robot based on your image processing output
 
 To get you off the ground quickly, all the source code shown in the lecture is available [online](https://github.com/LCAS/teaching/tree/2324-devel/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments). In particular, have a look at
 
@@ -17,6 +17,10 @@ To get you off the ground quickly, all the source code shown in the lecture is a
 
 ## Tasks
 
+### Task 0: Prepare your environment
+
+To make sure you have the latest version of the devcontainer, start by pulling the latest version: `git pull lcas.lincoln.ac.uk/lcas/devcontainer/ros2-teaching:2324-devel`. Hopefully, by now you know how to start the devcontainer in VSCode. If you have questions on how to do that, manage your git repository, and start the simulation, make sure you get support during the workshop immediately!
+
 ### Task 1: OpenCV with Python and ROS
 Develop Python code with the following abilities:
 1. Take the example code fragment [`opencv_bridge.py`](https://github.com/LCAS/teaching/blob/2324-devel/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/opencv_bridge.py) from the lecture and modify it so you can read from the camera of your turtlebot.
@@ -25,7 +29,13 @@ Develop Python code with the following abilities:
     
 
 ### Task 2: Colour Chasing Robot
-Try out the colour chasing robot presented in the lecture. Take the code from [`colour_chaser.py`](https://github.com/LCAS/teaching/blob/2324-devel/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/colour_chaser.py) you will need to find suitable parameters and colour spaces to segment out relevant colours and make the robot move towards the object you want it to follow. Place new objects and move different objects around in the environment and see if the robot will chase the objects. The turtlebots can also be launched in a empty world to make finding a coloured object a bit simpler `ros2 launch turtlebot3_gazebo empty_world.launch.py`.
+Try out the colour chasing robot presented in the lecture. Take the code from [`colour_chaser.py`](https://github.com/LCAS/teaching/blob/2324-devel/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/colour_chaser.py) you will need to find suitable parameters and colour spaces to segment out relevant colours and make the robot move towards the object you want it to follow. Place new objects and move different objects around in the environment and see if the robot will chase the objects. Feel free to change the simulation environment to your liking!
+
+### Task 3: First steps with the real robot
+
+* Work in pairs (find a partner) and get a robot from the delivery team
+* Read [[Using the real Limo Robot]] to get started
+
 
 ### To summarise this week
  

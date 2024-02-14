@@ -19,7 +19,7 @@ To get you off the ground quickly, all the source code shown in the lecture is a
 
 ### Task 0: Prepare your environment
 
-To make sure you have the latest version of the devcontainer, start by pulling the latest version: `git pull lcas.lincoln.ac.uk/lcas/devcontainer/ros2-teaching:2324-devel`. Hopefully, by now you know how to start the devcontainer in VSCode. If you have questions on how to do that, manage your git repository, and start the simulation, make sure you get support during the workshop immediately!
+To make sure you have the latest version of the devcontainer, start by pulling the latest version: `docker pull lcas.lincoln.ac.uk/lcas/devcontainer/ros2-teaching:2324-devel`. Hopefully, by now you know how to start the devcontainer in VSCode. If you have questions on how to do that, manage your git repository, and start the simulation, make sure you get support during the workshop immediately!
 
 ### Task 1: OpenCV with Python and ROS
 Develop Python code with the following abilities:

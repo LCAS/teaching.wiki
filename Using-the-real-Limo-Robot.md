@@ -51,7 +51,7 @@ This might be a lengthy procedure during first-time use so brace yourselves for 
 
 When connected via ssh to the robot, do the following steps:
 
-1. (only required once: install docker compose: `curl https://raw.githubusercontent.com/LCAS/limo_ros2/humble/.devcontainer/on_limo/install-docker-compose.sh | bash`
+1. (only required once: install docker compose: `curl https://raw.githubusercontent.com/LCAS/limo_ros2/humble/.devcontainer/on_limo/install-docker-compose.sh | bash -`
 1. download the docker-compose file from https://raw.githubusercontent.com/LCAS/limo_ros2/humble/.devcontainer/on_limo/docker-compose.yaml to the home directory on the robot using this command: `curl -o ~/docker-compose.yaml https://raw.githubusercontent.com/LCAS/limo_ros2/humble/.devcontainer/on_limo/docker-compose.yaml`
 1. login to the docker registry: `docker login -u lcas -p lincoln lcas.lincoln.ac.uk`
 1. run `docker compose up` (note this will take a very long time when done for the first time, as the new image is pulled from the server)

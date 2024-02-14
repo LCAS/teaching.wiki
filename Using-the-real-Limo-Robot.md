@@ -86,3 +86,14 @@ Your robot hardware is up and running! More detailed instructions are included i
 
    Try using as few commands as possible.
 
+---
+
+# Setup notes
+
+## update installation
+
+* make some space: `docker system prune -a` and `sudo apt-get purge "libre-office*"`
+* install `docker compose`: execute `.devcontainer/on_limo/install-docker-compose.sh` from limo_ros2 repo
+
+
+

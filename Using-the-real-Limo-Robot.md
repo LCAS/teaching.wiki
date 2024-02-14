@@ -37,9 +37,9 @@ This is entirely optional and not required.
 * you can connect to the robot's terminal using `ssh agilex@10.82.0.XXX` (again, you should know the IP address of your robot by now). The password is `agx`.
 
 
-# Connect your computer to the robot using Zenoh
+# Connect your devcontainer to the robot using Zenoh
 
-In your own computer's devcontainer (the one you also run the simulation in!), you connect your local ROS2 system to the robots as follows:
+In your own computer's devcontainer running in VSCode (the one you also run the simulation in!), you connect your local ROS2 system to the robots as follows:
 
 1. Make sure you are **not** running the simulation when connecting to the real robot! Stop it if you have to (`[Ctrl-C]`)
 1. start the bridge: `zenoh-bridge-ros2dds -e tcp/10.82.0.XXX:8888` (you need to add your robot's IP again here!) and keep it running

@@ -31,17 +31,18 @@ To enable the robot's touchscreen keyboard, first check if there is a small four
 ## VNC connection (optional, not needed)
 * Install a VNC viewer, e.g. from here: https://www.realvnc.com/en/connect/download/viewer/ and install it
 * Connect to your robot, e.g. to IP `10.82.0.XXX` (you have taken note of the IP address before) to have a more comfortable way to see the screen
-
 This is entirely optional and not required.
+
+## SSH connection (optional, only for debugging)
+* you can connect to the robot's terminal using `ssh agilex@10.82.0.XXX` (again, you should know the IP address of your robot by now). The password is `agx`.
 
 
 # Connect your computer to the robot using Zenoh
 
-
-In your own computer's devcontainer, you connect the local ROS2 system to the robots as follows:
+In your own computer's devcontainer (the one you also run the simulation in!), you connect your local ROS2 system to the robots as follows:
 
 1. Make sure you are **not** running the simulation when connecting to the real robot! Stop it if you have to (`[Ctrl-C]`)
-1. start the bridge: `zenoh-bridge-ros2dds -e tcp/10.82.0.XXX:8888` (you need to add your robot's IP here) and keep it running
+1. start the bridge: `zenoh-bridge-ros2dds -e tcp/10.82.0.XXX:8888` (you need to add your robot's IP again here!) and keep it running
 1. run `ros2 topic list -v` in a different terminal and you should see all the robot topics. Check which topic names are different to the simulation and which are the same.
 
 # Basic operations
@@ -49,15 +50,3 @@ In your own computer's devcontainer, you connect the local ROS2 system to the ro
 1. Now, let us use the graphical visualiser [RVIZ](https://github.com/ros2/rviz) to look at the robot and its sensor topics. Start by typing `rviz2`. Explore different sensor stream
 
 3. Teleoperation. Leave the RVIZ running. In a new terminal start the keyboard teleoperation node `ros2 run teleop_twist_keyboard teleop_twist_keyboard` and drive the robot around using the keyboard. Have fun, but pay attention to other robots and your human fellows, though!
-
----
-
-# Setup notes
-
-## update installation
-
-* make some space: `docker system prune -a` and `sudo apt-get purge "libre-office*"`
-* install `docker compose`: execute `.devcontainer/on_limo/install-docker-compose.sh` from limo_ros2 repo: https://raw.githubusercontent.com/LCAS/limo_ros2/humble/.devcontainer/on_limo/install-docker-compose.sh and run it as `bash install-docker-compose.sh`
-
-
-

@@ -2,7 +2,7 @@
 
 Besides the following tasks, make sure you have caught up with all the previous tasks. 
 
-**IMPORTANT:** You are expected to bring your source code from the previous workshop(s) to every workshop again. Also you are expected to take your own notes, e.g. about the commands you use, how things worked, etc, and have them available for every session. The workshops are successively building on top of each other. You need the knowledge from the previous workshops to engage in this one. It is strongly advised to store all your coding after every session. Best recommendation for this to use a source code repository, free to use from various providers, such as http://github.com or https://bitbucket.org/, for instance.
+**IMPORTANT:** You are expected to bring your source code from the previous workshop(s) to every workshop again. Also you are expected to take your own notes, e.g. about the commands you use, how things worked, etc, and have them available for every session. The workshops are successively building on top of each other. You need the knowledge from the previous workshops to engage in this one. It is strongly advised to store all your coding after every session.
 
 # Task for this week:
 
@@ -64,9 +64,7 @@ You already know that your uol_tidybot accepts a `geometry_msgs/Twist` message o
 
 However, assume you want to command your robot using wheel angular velocity yourself, so, you want to define the angular velocities ω for each wheel. Then, you need to use the forward kinematics to find the values for a suitable `Twist` message from given _ω_ values. 
 
-## Tasks
-
-### Task 1: Control a differential drive robot
+## Task 1: Control a differential drive robot
 
 1. Clone the skeleton package into your workspace
 
@@ -86,5 +84,24 @@ However, assume you want to command your robot using wheel angular velocity your
 The skeleton code for this task can be found in the file named robot_control_strategy_todo.py. Try to go through and understand the structure of the code. Ensure to address all the mini-tasks marked with #TODO and complete them.
 
 
+---
 
+## Task 2:  working towards assignment
+
+Following on from last week's colour segmentation and chaser and the [example given in the lecture](https://github.com/LCAS/teaching/blob/2324-devel/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/colour_chaser.py), now implement a simple _proportional_ controller:
+1. As usual launch the tidybot simulation.
+1. Write a little bit of Python code to drive towards *one* of the coloured boxes. You may, in addition to your own solution from last week, take the [colour chaser](https://github.com/LCAS/teaching/blob/2324-devel/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/colour_chaser.py) robot implementation, which simply rotates the robot to line up with a coloured object, as a start.
+1. All you need to do is to control the robot's linear and angular velocity according to the position of the detected pole. So, your robot's task is to chase after one specific colour. 
+1. Think about how you can model the situation that you drove so close that you cannot see the object any longer but you may want to continue to push it? How would you know when to stop?
+
+---
+
+## Task 3: Real Robot
+
+*Attempt this only if you have completed your work in simulation. By now you should have a working dev container that runs the simulation, and you should have a basic robot behaviour that rotates the robot towards a coloured object. You should be familiar with how to manage your code and how to subscribe to images and laser scan topics, and how to publish to make the robot move. If you are not sure about any of this, ask a member of the delivery team!*
+
+* Work in the same pairs as last week if you are already part of a pair. Use the same robot. The delivery team will help you.
+* Read [[Using the real Limo Robot]] to get started. Remember to check the robot out for use by you and your team mate.
+* Specifically, follow the instructions to [connect your own dev container to the robot](https://github.com/LCAS/teaching/wiki/Using-the-real-Limo-Robot#connect-your-devcontainer-to-the-robot-using-zenoh) and check that you can see all the topics from the actual robot
+* Take your implementations from the past weeks (turning towards coloured objects, using a laser scanner to avoid obstacles) and make them work on the real robot. You may have to change a few topic names and adjust parameters. Try to make your code so easily configurable that it can easily work either in simulation or reality. 
 

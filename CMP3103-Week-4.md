@@ -78,7 +78,7 @@ Here are 4 different control targets. 3 are setting the target linear and angula
 1. $v(t) = 0.5\  m/s$, $\omega(t) = 0~rad/s$
 2. $v(t) = 1\ m/s$, $\omega(t) = 2\ rad/s$
 3. $v(t) = 0\ m/s$, $\omega(t) = 2\ rad/s$
-4. wheels angular velocities are $\omega(t)_L= 20~rad/s$ and $\omega(t)_R= 18~rad/s$
+4. wheels angular velocities are $\omega(t)_L= 20\ rad/s$ and $\omega(t)_R= 18\ rad/s$
 
 Using pen and paper (or other suitable means, but not programming the robot), analytically infer the resulting trajectories of the robot for each of the 4 control targets. Describe the motion the robot takes in each case. Discuss this in terms of the speed and the geometrical shape the robot's motion prescribes.
 

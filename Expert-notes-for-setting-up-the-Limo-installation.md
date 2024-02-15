@@ -26,7 +26,7 @@ When connected via ssh to the robot, do the following steps:
 
 # Additional trouble shooting
 
-* make some space: `docker system prune -a` and `sudo apt-get purge "libre-office*"`
+* make some space: `docker system prune -a` and `sudo apt-get purge "libreoffice*"` and open disks and delete the unused `nano` and resize the first partition to fill the entire SD Card
 
 
 

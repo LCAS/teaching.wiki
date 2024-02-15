@@ -6,7 +6,10 @@ Besides the following tasks, make sure you have caught up with all the previous 
 
 # Task for this week:
 
-In the lecture the robot kinematics (internal kinematics, external kinematics, direct kinematics, and inverse kinematics) for a robot with a differential drive (like the turtlebot) have been introduced.
+In the lecture the robot _kinematics_ (internal kinematics, external kinematics, direct kinematics, and inverse kinematics) for a robot with a differential drive (like the our Limo robot is operating in) have been introduced.
+You already know that your robot accepts a geometry_msgs/Twist message on the topic /cmd_vel to receive motion commands. This Twist message defines the linear velocity and the angular velocity of the entire robot, which the robot's driver converts into angular velocities $\omega_L(t)$ and $\omega_R(t)$ using the "inverse kinematics".
+
+Now you will explore how we can write a simple controller using the kinematic model introduced in the lecture that instead takes as input those 2 angular wheel velocities $\omega_L(t)$ and $\omega_R(t)$ as given, and eventually moves the robot (using `/cmd_vel`) according to those input control variables.
 
 - Internal robot kinematics 
 

@@ -7,21 +7,33 @@ Besides the following tasks, make sure you have caught up with all the previous 
 # Task 1: Kinematics
 
 In the lecture the robot _kinematics_ (internal kinematics, external kinematics, direct kinematics, and inverse kinematics) for a robot with a differential drive (like the our Limo robot is operating in) have been introduced.
+
 You already know that your robot accepts a geometry_msgs/Twist message on the topic /cmd_vel to receive motion commands. This Twist message defines the linear velocity and the angular velocity of the entire robot, which the robot's driver converts into angular velocities $\omega_L(t)$ and $\omega_R(t)$ using the "inverse kinematics".
+
+<figure>
+<p align="center" width="100%">
+  <img src="https://github.com/LCAS/teaching/assets/7587302/5476cc3a-7737-4b76-9e2f-01d3fe5279f9" alt="" width="600">
+</p>
+</figure>
+
+<p style="text-align: center;">
+A diffential drive controler[1]. The global and local coordinate systems are denoted as $X_g, Y_g$ and $X_m, Y_m$, respectively. The coordinates in the global frame represented as $x$ and $y$, are expressed in the local frame as $x_m$ and $y_m$. All measurements are in meters. 
+</p>
+
 
 Now you will explore how we can write a simple controller using the kinematic model introduced in the lecture that instead takes as input those 2 angular wheel velocities $\omega_L(t)$ and $\omega_R(t)$ as given, and eventually moves the robot (using `/cmd_vel`) according to those input control variables.
 
 - Internal robot kinematics 
 
 $$\begin{bmatrix}
+\dot{x_m}(t)\\ 
+\dot{y_m}(t)\\ 
+\dot{\Phi(t)}
+\end{bmatrix}=\begin{bmatrix}
 v_{X_m}(t)\\ 
 v_{Y_m}(t)\\ 
 \omega(t)
-\end{bmatrix} = \begin{bmatrix}
-v_{X_m}(t)\\ 
-v_{Y_m}(t)\\ 
-\omega(t)
-\end{bmatrix} = \begin{bmatrix}
+\end{bmatrix}= \begin{bmatrix}
 r/2 & r/2\\ 
 0 & 0 \\
 -r/L & r/L
@@ -107,4 +119,8 @@ Following on from last week's colour segmentation and chaser and the [example gi
 * Read [[Using the real Limo Robot]] to get started. Remember to check the robot out for use by you and your team mate.
 * Specifically, follow the instructions to [connect your own dev container to the robot](https://github.com/LCAS/teaching/wiki/Using-the-real-Limo-Robot#connect-your-devcontainer-to-the-robot-using-zenoh) and check that you can see all the topics from the actual robot
 * Take your implementations from the past weeks (turning towards coloured objects, using a laser scanner to avoid obstacles) and make them work on the real robot. You may have to change a few topic names and adjust parameters. Try to make your code so easily configurable that it can easily work either in simulation or reality. 
+
+## Reference
+1.  Gregor Klancar, Andrej Zdesar, Saso Blazic, and Igor Skrjanc. Wheeled mobile robotics: from fundamentals towards autonomous systems.
+    Butterworth-Heinemann, 2017.
 

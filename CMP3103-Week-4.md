@@ -17,7 +17,7 @@ You already know that your robot accepts a geometry_msgs/Twist message on the to
 </figure>
 
 <p style="text-align: center;">
-A diffential drive controler[1]. The global and local coordinate systems are denoted as $X_g, Y_g$ and $X_m, Y_m$, respectively. The coordinates in the global frame represented as $x$ and $y$, are expressed in the local frame as $x_m$ and $y_m$. All measurements are in meters. 
+A differential drive controller[1]. The global and local coordinate systems are denoted as $X_g, Y_g$ and $X_m, Y_m$, respectively. The coordinates in the global frame represented as $x$ and $y$, are expressed in the local frame as $x_m$ and $y_m$. All measurements are in meters. 
 </p>
 
 

@@ -26,9 +26,9 @@ If you're on a Lab Ubuntu PC... you may need to reopen VS Code as a new window (
 
 1. stop all processes inside the terminals of your VSCode environment (e.g. with `[ctrl-c]` in the terminals)
 1. make sure you have saved all your work somewhere, e.g. on github, or the likes
-1. __If you are on a shared computer (e.g. the lab PCs)__, make sure you log out of everything and you removed any files etc[^labfiles].
+1. __If you are on a shared computer (e.g. the lab PCs)__, make sure you log out of everything and you removed any files etc[^1].
 
-[^labfiles]: The Lab PCs are configured to delete files saved to delete files on restart. On windows all files will be removed, but on ubuntu only some folders such as, the Documents, Downloads, and Desktop. Please make sure you only work inside of these folders.
+[^1]: The Lab PCs are configured to delete files saved to delete files on restart. On windows all files will be removed, but on ubuntu only some folders such as, the Documents, Downloads, and Desktop. Please make sure you only work inside of these folders.
 
 
 

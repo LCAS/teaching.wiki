@@ -14,11 +14,22 @@ __Note:__ Any changes you have been done in your home directory on this desktop 
 
 __Note:__ If you have installed docker with sudo on linux, you may receive the following error message when logging in `Got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Post "http://%2Fvar%2Frun%2Fdocker.sock/v1.24/auth": dial unix /var/run/docker.sock: connect: permission denied` if so, run all docker commands beginning with `sudo` or add your user to the `docker` group and log in again.
 
+## Docker isn't installed?
+
+You may have an error in VS Code saying that "docker is not installed" to resolve this, you should open a terminal and run the `docker` command. You should get a list of commands you can use. This means docker is installed on your machine.
+
+If you're using Windows or macOS: make sure that Docker Desktop is running.
+
+If you're on a Lab Ubuntu PC... you may need to reopen VS Code as a new window (right-click the icon on the dock, click `new empty window`), this is because it can't find the `.devcontainer` configuration file. You should be able to proceed as normal.
+
 # After your work, shut everything down
 
 1. stop all processes inside the terminals of your VSCode environment (e.g. with `[ctrl-c]` in the terminals)
 1. make sure you have saved all your work somewhere, e.g. on github, or the likes
-1. __If you are on a shared computer (e.g. the lab PCs)__, make sure you log out of everything and you removed any password files etc.
+1. __If you are on a shared computer (e.g. the lab PCs)__, make sure you log out of everything and you removed any files etc[^labfiles].
+
+[^labfiles]: The Lab PCs are configured to delete files saved to delete files on restart. On windows all files will be removed, but on ubuntu only some folders such as, the Documents, Downloads, and Desktop. Please make sure you only work inside of these folders.
+
 
 
 ## This is what it looks like

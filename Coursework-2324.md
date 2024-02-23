@@ -71,4 +71,7 @@ For the coursework assignment, a number of different simulation worlds have been
   ![level 3_2_3](image-4.png)
 
 
-<p style="text-align:center; font-size:5em; color:green">Good ROS Hacking!</p>
+### Real Robots
+
+You have a lot of freedom when showing your work on the real robots. Generally, the same complexity levels apply, but you can vary the number of objects, walls and obstacles more freely. You are allowed to explore how your implementation deals with different challenges, and make sure that in your short video you highlight the performance in response to the respective environment. [[Using the real Limo Robot]] is your starting point.
+

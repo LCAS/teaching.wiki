@@ -1,35 +1,41 @@
 # Using the Module's Docker Image
 
 All software required is deployed as a Docker image, allowing anyone to run this on any computer that has [Docker](https://en.wikipedia.org/wiki/Docker_(software)) installed. 
-The containerised development environment is made available as a "DevContainer", heavily customised for the work within the [Lincoln Centre for Autonomous Systems (L-CAS)](http://lcas.lincoln.ac.uk/) and to contain a [ROS2](https://docs.ros.org/en/humble/Installation.html) development environment.
+The containerised development environment is based on [KASM Community Edition](https://www.kasmweb.com/community-edition) images, heavily customised for the work within the [Lincoln Centre for Autonomous Systems (L-CAS)](http://lcas.lincoln.ac.uk/) and to contain a [ROS2](https://docs.ros.org/en/humble/Installation.html) development environment.
 
-You are provided with a GitHub Repository, that has the DevContainer preconfigured for you use and which you can use for your own development. Please see here: https://github.com/LCAS/ros2-teaching-ws
+## Install Docker on your computer (optional if you want to use your own computer)
 
-The documentation of how to use that DevContainer can be found in https://github.com/LCAS/ros2-teaching-ws/blob/main/README.md 
+To install Docker on your own computer (_not needed, if you are using the SoCS lab computers!!_), make sure you follow the instructions for your OS (Windows, MacOS, Linux) at https://docs.docker.com/get-docker/. Make sure you also have `docker-compose` installed (is default in the standard installation packages, so normally nothing needs to be done).
 
-If you have any questions, please use the [Module's MS Teams Channel](https://teams.microsoft.com/l/channel/19%3A77m9x9El7MRNe73dhdvVp2InKgGJUhy1GQRxjXE15uI1%40thread.tacv2/General?groupId=ebdf739e-0e78-4287-97f8-f369f02a1f7a&tenantId=952e47c4-05de-4282-83af-5f4b46b1628f)
+# Getting the _docker-compose_ file
+
+The deployment of a Docker container can be made very easy and straight forward with the use of _docker-compose_. The configuration file for this module should be downloaded from https://raw.githubusercontent.com/LCAS/kasm-workspaces-core-images/develop/kasm-lcas-jammy.docker-compose.yaml. Save this single configuration file in a directory (e.g named `lcas-docker`, or similar). It is from this folder that you will start your docker container, so remember where it is.
+
+# Starting up your container
+
+1. Open a terminal / powershell on your computer
+1. Log in to the L-CAS docker registry, i.e. run `docker login lcas.lincoln.ac.uk`, with user name `lcas`, and password `lincoln`
+1. Navigate to the directory where you have saved the file `kasm-lcas-jammy.docker-compose.yaml` (see above).
+1. In this directory run `docker compose -f kasm-lcas-jammy.docker-compose.yaml pull` (on slightly older docker installations the command is acutally `docker-compose` with a `-`). When you do this the very first time it will take quite a long time, as the image is being downloaded first from the registry. It's advisable to run this every time before you start working, to ensure you always have the latest version. 
+1. Still in the directory, run `docker compose -f kasm-lcas-jammy.docker-compose.yaml up -d`, which will start the container with the virtual desktop (again, on your installation it may be `docker-compose` with a `-`)
+1. open https://localhost:6901 in your browser (Chrome works best). Use username `kasm_user` with password `password` to log in. You can now develop in the provided desktop environment
 
 
-__Note:__ Any changes you have been done in your home directory on this desktop are deleted if your dev container is deleted. So please make sure you store all your work properly on a source revision system like GitHub.
+__Note:__ Any changes you have been done in your home directory on this desktop are retained and will still be there when you start the container again next time, but you must never assume that the data is safe. _Always_ keep a copy of all your source code (i.e. push to GitHub or the likes). Also, this means if anyone else starts the container, they have access to all your data, unless you delete them, see next section. _You must NOT leave any personal data (including logins and password) on the lab PCs when you leave, so it's important you clean up after yourself_
 
-__Note:__ If you have installed docker with sudo on linux, you may receive the following error message when logging in `Got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Post "http://%2Fvar%2Frun%2Fdocker.sock/v1.24/auth": dial unix /var/run/docker.sock: connect: permission denied` if so, run all docker commands beginning with `sudo` or add your user to the `docker` group and log in again.
-
-## Docker isn't installed?
-
-You may have an error in VS Code saying that "docker is not installed" to resolve this, you should open a terminal and run the `docker` command. You should get a list of commands you can use. This means docker is installed on your machine.
-
-If you're using Windows or macOS: make sure that Docker Desktop is running.
-
-If you're on a Lab Ubuntu PC... you may need to reopen VS Code as a new window (right-click the icon on the dock, click `new empty window`), this is because it can't find the `.devcontainer` configuration file. You should be able to proceed as normal.
+__Note:__ If you have installed docker with sudo on linux, you may receive the following error message when logging in `Got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Post "http://%2Fvar%2Frun%2Fdocker.sock/v1.24/auth": dial unix /var/run/docker.sock: connect: permission denied` if so, run all docker commands beginning with `sudo` or add your user to the docker group.
 
 # After your work, shut everything down
 
-1. stop all processes inside the terminals of your VSCode environment (e.g. with `[ctrl-c]` in the terminals)
-1. make sure you have saved all your work somewhere, e.g. on GitHub, or the likes
-1. __If you are on a shared computer (e.g. the lab PCs)__, make sure you log out of everything, and you removed any files etc. (The Lab PCs are configured to delete files saved to delete files on restart. On Windows all files will be removed, but on Ubuntu only some folders such as, the Documents, Downloads, and Desktop. Please make sure you only work inside these folders.)
-
+1. stop all processes inside the virtual desktop (e.g. with `[ctrl-c]` in the terminals)
+1. make sure you have saved all your work somewhere, e.g. on github, uploaded to OneDrive (browser), or on Teams (you can have a chat with yourself to keep notes and files!)
+1. __If you are on a shared computer (e.g. the lab PCs)__, make sure you log out of everything and you removed any password files etc.
+1. make sure to stop the container with the command `docker compose -f kasm-lcas-jammy.docker-compose.yaml down` 
+1. __If you are on a shared computer (e.g. the lab PCs)__ and you want to really make sure all your personal information is removed, simply run `docker volume rm kasm_lcas_jammy_home_root` to wipe all user files. Then, next time the container is restarted, it starts we a blank user directory (So, make sure you know how to quickly recreate your working environment. Again, best practice is to use something like git with https://github.com or https://gitlab.com
 
 
 ## This is what it looks like
 
-https://uol.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1bc88d3d-8529-479d-8750-b10500cef213
+[![desktop-video](docker-desktop.gif)](https://youtu.be/OcItGlbzu9w)
+
+

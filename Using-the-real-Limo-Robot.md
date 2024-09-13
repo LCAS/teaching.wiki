@@ -7,25 +7,53 @@ Check the [manufacturer's webpage](https://global.agilex.ai/products/limo) and r
 
 When you are using the Limo robot you should make sure that you have read, understand and are following the [risk assessment (intranet link)](https://lncn.ac/limora). The high level overview of this is that you should check out the Limo before you use it, and take care not to drive it recklessly. You should not leave batteries charging unattended, and if you notice that the battery has been damaged, report this to a member of staff.
 
+You should also take a point of noticing the LEDs at the front. They indicate what state the wheels are in. You should have them in the orange mode. This is for differential drive mode. 
+
+You may also want to stop the wheels, you do this by pressing the power button briefly. This will set the LEDs to red. 
+
+The wheels can also be used in Ackerman mode, this is when the LEDs are green. However, if you want to change the wheel mode, you should return it to the orange mode when you have finished.
+
 # 1. Setting up your developer machine
 
-In all teaching settings, you should ensure that you are using a Lab PC to connect to the Limo robots. This is because of network segmentation between the robots and eduroam. The robots are not connected to eduroam.
+In all teaching settings, you should ensure that you are using a Lab PC to connect to the Limo robots. This is because of network segmentation between the robots and eduroam. ****The robots are not connected to eduroam.****
 
+However, in research settings, you should contact the technician deploying the Limo for advice.
 
+/// to be implemented
 
 # 2. Setting up your robot
 
 ## Get your robot and check it out
-* Take the box and scan the QR code on it. Fill out the online form to check out the robot for your use. Remember to use the same form to check it back in when you are done!
-* Keep the robot always on the floor to avoid it accidentally driving off a table!
+
+<img src="https://github.com/user-attachments/assets/463a8de9-f576-4484-ae5c-369b900c0304" alt="QR Code on the box to scan" width="600">
+
+* Take the box and scan the QR code on it, or visit [lncn.ac/LimoUse](https://lncn.ac/limouse). 
+* Fill out the online form to check out the robot for your use. 
+* When you have finished using the robot, you will need to use the same form again to let us know you've finished using it!
 
 ## Battery
-* Ensure you insert the battery correctly (so that the ribbon is underneath it).
+<img src="https://github.com/user-attachments/assets/75a1f1a2-7b33-4642-a007-e9c3ea8285d5" alt="Installing battery" width="600">
+
+* Make sure the leads coming from the battery are facing towards yourself, and on the left.
+* Make sure the ribbon is laying underneath the battery (you should use this to lightly slide out the battery rather than the lead)
+
+<img src="https://github.com/user-attachments/assets/ee4d79ee-d8bc-424f-a083-5bad408c1bfc" alt="Connecting battery" width="600">
+
+* You should then connect the two yellow connectors together.
+
+<img src="https://github.com/user-attachments/assets/294673bb-a4f5-4d24-ac63-59943161a534" alt="Battery flap closed" width="600">
+
+* Then close the flap.
   
 ## Power up
+
 * Press and hold the power button for about 5 seconds (until it beeps) to turn the robot on.
 
+<img src="https://github.com/user-attachments/assets/79beb2f0-9afe-47f1-9e8d-69b2415cb392" alt="Power Button" width="600">
+
 ## Power down
+* Press the shutdown button on the back of the display
+* Wait until the screen is completely off, then...
 * Press and hold the power button for about 5 seconds (until it beeps) to turn the robot off again.
 
 ## Zenoh Container
@@ -34,7 +62,7 @@ The robot uses Docker under the hood to run the ROS2 environment, don't worry â€
 
 This container is called the 'Zenoh Container' as it makes use of [Zenoh](https://github.com/eclipse-zenoh/zenoh-plugin-dds) which is a tool we are going to be using to share data between the robot and the developer machine. 
 
-If you've previously used ROS1, the ROS_MASTER_URI is used to establish a client-server relationship with the robot. However, in ROS2, the system has shifted to using [DDS (Data Distribution Service)](https://design.ros2.org/articles/ros_on_dds.html), which enables decentralized communication and coordination. DDS allows for more flexible and scalable control, facilitating the management of multiple robots in a coordinated fleet without relying on a single server.
+If you've previously used ROS1, you would use "ROS_MASTER" to establish a client-server relationship with the robot. However, in ROS2, the system has shifted to using [DDS (Data Distribution Service)](https://design.ros2.org/articles/ros_on_dds.html), which enables decentralized communication and coordination. DDS allows for more flexible and scalable control, facilitating the management of multiple robots in a coordinated fleet without relying on a single server. This does not work in our setting, so we are using Zenoh as a replacement for DDS.
 
 On the display on the back of the Limo, you should now see a screen which tells you the state of the robot.
 
@@ -53,7 +81,7 @@ Then you will see some text which shows the state of the container.
 
 # 3. Connect your devcontainer to the robot using Zenoh
 
-In your own computer's devcontainer running in VSCode (the one you also run the simulation in!), you connect your local ROS2 system to the robots as follows:
+In your developer machine, go back to the devcontainer running in VSCode (the one you also run the simulation in).
 
 1. Make sure you are **not** running the simulation when connecting to the real robot! Stop it if you have to (`[Ctrl-c]`)
 1. start the bridge: `zenoh-bridge-ros2dds -e tcp/10.82.0.XXX:8888` (you need to add your robot's IP again here!) and keep it running
@@ -61,7 +89,13 @@ In your own computer's devcontainer running in VSCode (the one you also run the 
 
 To disconnect from the robot's ROS system, simply stop the `zenoh-bridge-ros2dds` process by pressing `[Ctrl-c]` in the terminal where it is running.
 
+You will need to open multiple terminals in VS Code. You can do this by pressing either the `+` button for a new terminal window, or you can press the two boxes button to split the current window.
+
+![vscode_newsplitterm](https://github.com/user-attachments/assets/dc2965f5-e317-42f0-85bd-a006f004e829)
+
 # 4. Moving the robot around and getting some data back
+
+## Moving the robot
 
 1. Now, let us use the graphical visualiser [RVIZ](https://github.com/ros2/rviz) to look at the robot and its sensor topics. Start by typing `rviz2`. Explore different sensor stream
 

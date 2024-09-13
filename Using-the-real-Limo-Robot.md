@@ -28,6 +28,28 @@ In all teaching settings, you should ensure that you are using a Lab PC to conne
 ## Power down
 * Press and hold the power button for about 5 seconds (until it beeps) to turn the robot off again.
 
+## Zenoh Container
+
+The robot uses Docker under the hood to run the ROS2 environment, don't worry — you don't need to know everything about it. You just need to know that it is a box that the docker environment runs in, and it needs to be running for ROS2 to work.
+
+This container is called the 'Zenoh Container' as it makes use of [Zenoh](https://github.com/eclipse-zenoh/zenoh-plugin-dds) which is a tool we are going to be using to share data between the robot and the developer machine. 
+
+If you've previously used ROS1, the ROS_MASTER_URI is used to establish a client-server relationship with the robot. However, in ROS2, the system has shifted to using [DDS (Data Distribution Service)](https://design.ros2.org/articles/ros_on_dds.html), which enables decentralized communication and coordination. DDS allows for more flexible and scalable control, facilitating the management of multiple robots in a coordinated fleet without relying on a single server.
+
+On the display on the back of the Limo, you should now see a screen which tells you the state of the robot.
+
+![image](https://github.com/user-attachments/assets/380c8746-06e9-496a-9948-251f3be387b3)
+
+The hostname is displayed in big text, and it is the serial number of the Limo. We use this to track and maintain the robots we have.
+
+The IP is the numbers that start with `10.82.0.x`, you will need to use this to connect to the Limo from your developer machine.
+
+Then you will see some text which shows the state of the container.
+
+- If the container is `running` you can continue with the next steps.
+- If the container is `shutdown` you will need to start the container. You should see on the desktop a blue icon that says 'Zenoh Docker On' press this, and wait a few seconds. It will then update to say it is running. Once it is running — you can continue.
+- If the container is in a `error` state, ask for some help from the staff in the room. But, you may be able to resolve it by turning 'Zenoh Docker' off and then back on again.
+
 
 # 3. Connect your devcontainer to the robot using Zenoh
 

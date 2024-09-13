@@ -84,7 +84,7 @@ If these steps do not work for your research — please contact the technician w
 
 ## Zenoh Container
 
-The robot uses Docker under the hood to run the ROS2 environment, don't worry — you don't need to know everything about it. You just need to know that it is a box that the docker environment runs in, and it needs to be running for ROS2 to work.
+The robot uses Docker under the hood to run the ROS2 environment. Don't worry — you don't need to know everything about it. You just need to know that docker is a box that the ROS2 environment runs in. And we need it to be running so we can connect to the robot.
 
 This container is called the 'Zenoh Container' as it makes use of [Zenoh](https://github.com/eclipse-zenoh/zenoh-plugin-dds) which is a tool we are going to be using to share data between the robot and the developer machine. 
 

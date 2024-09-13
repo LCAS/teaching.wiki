@@ -68,6 +68,8 @@ If these steps do not work for your research — please contact the technician w
 <img src="https://github.com/user-attachments/assets/294673bb-a4f5-4d24-ac63-59943161a534" alt="Battery flap closed" width="600">
 
 * Then close the flap.
+
+** ⚠️ When you have finished with the Limo, the battery should be placed back into the top of the case like you found it. **
   
 ## Power up
 

@@ -69,7 +69,7 @@ If these steps do not work for your research — please contact the technician w
 
 * Then close the flap.
 
-** ⚠️ When you have finished with the Limo, the battery should be placed back into the top of the case like you found it. **
+**⚠️ When you have finished with the Limo, the battery should be placed back into the top of the case like you found it.**
   
 ## Power up
 

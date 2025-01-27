@@ -1,1 +1,0 @@
-[This page has moved to LCAS/limo_ros2/wiki](https://github.com/LCAS/limo_ros2/wiki/Expert-notes-for-setting-up-the-Limo-installation)

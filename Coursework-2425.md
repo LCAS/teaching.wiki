@@ -17,9 +17,8 @@ That said, you should not worry, if you are do nothing wrong you have nothing to
 Here are a few quick reminders and commands you will likely use regularly:
 * [[Using the Docker Image]] describes something you should be very familiar with by now. Your solution must work in the provided devcontainer as that's where it will be tested in.
   * Make sure you have the latest version of the devcontainer with all features. To remind you how to get it:
-    1. `docker login -u lcas -p lincoln lcas.lincoln.ac.uk`
-    1. `docker pull lcas.lincoln.ac.uk/lcas/devcontainer/ros2-teaching:2324-devel`
-  * Then you are ready to launch VSCode with your configured repository which you derived from the [`ros-teaching-ws`](https://github.com/LCAS/ros2-teaching-ws/blob/main/README.md) repository during the week 1 workshop (watch the recording of it if you missed it).
+    1. `docker pull lcas.lincoln.ac.uk/devcontainer/ros2-teaching:4`
+  * Then you are ready to launch VSCode with your configured repository which you derived from the module's [template repository](https://github.com/UoL-SoCS/cmp3103-ws) during the week 1 workshop (watch the recording of it if you missed it!).
 * Simulation:
   * You will find that the new simulation environment has some coloured horizontal "markers" on both sides (here shown for the simple simulation environment without obstacles):
     ![Markers](image.png)

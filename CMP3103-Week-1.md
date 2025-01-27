@@ -1,36 +1,36 @@
 # Some general recommendations and rules for the workshop engagement
 
 1. **Be active, seek support**: both within your team of peers and the delivery team. We are here to help you. If you don't ask, we don't know what you may be struggling with! Also, use the MS team's channel pro-actively!
-1. **Keep notes and code**: Everything that you got working, you want to make sure you can find again. Keep a log of the command lines that you use regularly, put them in a text file that you store online and have always at hand, etc. Best practice is to keep all your code at the end of the session in a code repository (GitHub, GitLab, bitbucket, you name it) so that you can just check it out at another location/PC or even at home at any time needed. You will find that we share all relevant code fragments also on GitHub with you (https://github.com/LCAS/teaching/tree/lcas_melodic/cmp3103m-code-fragments/scripts). You are *strongly encouraged* to base your work on the provided GitHub Repository https://github.com/LCAS/ros2-teaching-ws (see its [`README.md`](https://github.com/LCAS/ros2-teaching-ws/blob/main/README.md))
+1. **Keep notes and code**: Everything that you got working, you want to make sure you can find again. Keep a log of the command lines that you use regularly, put them in a text file that you store online and have always at hand, etc. Best practice is to keep all your code at the end of the session in a code repository (GitHub, GitLab, bitbucket, you name it) so that you can just check it out at another location/PC or even at home at any time needed. You will find that we share all relevant code fragments also on GitHub with you (https://github.com/LCAS/teaching/tree/2425-devel/src/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments). You are *strongly encouraged* to base your work on the provided GitHub Repository https://github.com/UoL-SoCS/cmp3103-ws (see its [`README.md`](https://github.com/UoL-SoCS/cmp3103-ws/blob/main/README.md)).
 Be an actual computer scientist/software developer and don't put code or command line notes in Word or Google Docs, etc! Simply, don't ;-)
 1. **If things are not working immediately, don't give up**: Seek help, and once it works, make sure you make a note of what you did to make it work. There are no stupid questions! But asking the same thing again and again because you didn't write it down is a bit stupid ;-)
-1. **Google yourself**: We are working with Python in ROS2. This is probably the most widely used combination for doing robotics these days. There is a huge community out there that have answered most questions already. As level 3 students you are expected to be able to solve problems and seek solutions yourself. You will always find us very willing to help you, but isn't it much more rewarding to find a solution yourself?
+1. **Google for yourself**: We are working with Python in ROS2. This is probably the most widely used combination for doing robotics these days. There is a huge community out there that have answered most questions already. As level 3 students you are expected to be able to solve problems and seek solutions yourself. You will always find us very willing to help you, but isn't it much more rewarding to find a solution yourself?
 
 
 # This week: Getting to know your simulation
 
-This week, we'll look at simulation and setting up our computers and working environments.
+This week, we'll look at simulation mainly and setting up our computers and working environments.
 
 ## Getting your VSCode up and running
 
 First, let's set up the environment we'll be working in
 
-1. boot your computer as instructed by the delivery team. On the lab PCs, we shall boot into Linux to run our Docker container in:
-    * To use Linux on the lab PCs, start the computer and press `[F12]` until you can select "Ubuntu" to boot into
-    * on Windows (if you have your own computer), make sure you install and start "Docker Desktop" (see next step)
+1. Boot your computer as instructed by the delivery team. On the lab PCs, we recommend using  Linux to run our Docker container, but you may also try it on Windows or your own computer.
 1. Locate VSCode (or [install it](https://code.visualstudio.com/download), if you don't have it yet), and start it.
-1. Read and follow the instructions on the [[Using the Docker Image]] page. In particular recommended, create your own git repository already at this stage, by forking the https://github.com/LCAS/ros2-teaching-ws repository and then *clone* it in your VSCode instance. It should prompt you to open the devContainer.  
-1. After the step above, you should have access to the provided DevContainer. This is a containerised development environment based on Ubuntu 22.04. 
+1. Read and follow the instructions on the [[Using the Docker Image]] page. In particular recommended, create your own git repository already at this stage, by forking the https://github.com/UoL-SoCS/cmp3103-ws repository and then *clone* it in your VSCode instance. It should prompt you to open the devContainer.
+1. You will have to wait a bit for the DevContainer image to download.  
+1. After this, you should have access to the provided DevContainer. This is a containerised development environment based on Ubuntu 22.04 with ROS "humble" and all required software installed already. 
 
-## Getting to know the virtual desktop
+## Getting to know your environment
 
-Work now your VSCode Environment.
+Work now your VSCode DevContainer Environment.
 
-1. Open a *terminal*, you'll mostly be using commands in the terminal. _Hints:_ 
+1. In VSCode, open a *terminal*, you'll mostly be using commands in the terminal. _Hints:_ 
     * `[Ctrl-C]` will stop a currently running command
     * `[Tab]` is very useful to auto-complete a command
     * `[Up]` and `[Down]` allow you to browse the history of previously typed commands
     * _(for Linux newbies:)_ get used to work with the terminal in Linux: a good starting point is [the official tutorial for beginners](https://help.ubuntu.com/community/UsingTheTerminal). _Please skip the bit about adding a new user._
+
 1. Try our simulation following this. Get some very basic ROS commands going: read tutorials 1-6 ("_1.1 Beginner Level_") from [the official ROS2 tutorials](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html) as a good starting point. (BTW, You are using ROS2 *humble*). First, focus on "understanding nodes" and "understanding topics". You don't need to do the tasks, but read them.
   1. work through the ROS2 tutorial on topics: https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html
   1. start the simulation with this command: `ros2 launch uol_tidybot tidybot.launch.py`

@@ -9,7 +9,7 @@
 
 ## Preparation
 
-Make sure you have fully understood and completed the Week 1 task! All steps to get started with the virtual environment are described in [[Using the Docker Image]], and the steps are also in the Panopto Workshop recording of last week. 
+Make sure you have fully understood and completed the [[CMP3103 Week 1]] task! All steps to get started with the virtual environment are described in [[Using the Docker Image]], and the steps are also in the Panopto Workshop recording of last week. 
 A quick reminder on how to start the simulation:
 1. start the simulation with this command: `ros2 launch uol_tidybot tidybot.launch.py`
 1. start a simple keyboard teleoperator (in another terminal!): `ros2 run teleop_twist_keyboard teleop_twist_keyboard`
@@ -33,7 +33,7 @@ A quick reminder on how to start the simulation:
       ```
       Find out what `-r 10` does here! Remember `ros2 topic pub -h` shows the command documentation
     (You can stop this command by hitting `[Ctrl]-C` on your keyboard!)
-1. Watch your Limo robot move. Reflect what is happening. 
+1. Watch your Limo robot move. Reflect what is happening. (You may try this on a real robot!)
 1. Try to make it go around in a circle (with about 0.5m radius) smoothly by modifying the above command.
 
 
@@ -53,9 +53,9 @@ A quick reminder on how to start the simulation:
 A `Twist` message has two parts that are important:
 * `Twist.linear`: this has x,y,z components for which you can specify the speed in m/s. Please don't go beyond 0.6
 * `Twist.angular`: this also has x,y,z components and determines how quick the robot should rotate around one of the axes in radians/s. Please don't go beyond PI.
-To determine which axis you want to move along and turn around, please have a look at the picture below:
+To determine which axis you want to move along and turn around, please have a look at the picture below (The "right hand rule of robotics convention"):
 
-    ![Turtlebot axes](turtlebot_axes.png)
+    ![Robot axes](right-hand-rule.png)
 
 _Red: x, green: y, blue: z_
 

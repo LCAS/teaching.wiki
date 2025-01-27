@@ -1,4 +1,4 @@
-# Coursework Assignment 23/24
+# Coursework Assignment 24/25
 
 Read the **Assessment Item 1 Coursework page on Blackboard**! Make sure you read the assignment brief and CRG and understand it. Make sure you also understand the 3 different complexity levels. Focus on making a good solution for the simple level first! Ask the module team if anything is unclear!
 
@@ -65,7 +65,7 @@ For the coursework assignment, a number of different simulation worlds have been
 * Hence here is how you populate the environment with boxes of red and green colours, respectively:
   * to put e.g. 10 __green__ boxes, you can run `ros2 run  uol_tidybot generate_objects --ros-args -p red:=false -p n_objects:=10`. As before, `n_objects` can be set to the number you like, the ROS parameter `red` is a boolean, indicating if red boxes should be generated. Green is the default (`red` is `false`).
   * consequently, this is the command to generate 10 __red__ boxes: `ros2 run  uol_tidybot generate_objects --ros-args -p red:=true -p n_objects:=10`. 
-  * There are more parameters then `n_objects` and `red` you could play with, but these 2 will do well in general. If you are really keen, you can find others documented in the source code of [`spawn_objects.py`](https://github.com/LCAS/teaching/blob/2324-devel/uol_tidybot/uol_tidybot/spawn_objects.py) and play with them.
+  * There are more parameters then `n_objects` and `red` you could play with, but these 2 will do well in general. If you are really keen, you can find others documented in the source code of [`spawn_objects.py`](https://github.com/LCAS/teaching/blob/2425-devel/src/uol_tidybot/uol_tidybot/spawn_objects.py) and play with them.
 * Here a view of and example pf a full level 3 challenge of 10 red and 10 green boxes, with `rviz2` showing some sensor streams:
   ![level 3_2_3](image-4.png)
 

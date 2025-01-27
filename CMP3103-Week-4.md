@@ -77,7 +77,7 @@ You already know that your Limo accepts a `geometry_msgs/Twist` message on the t
 
 ### Getting ready
 
-1. download https://github.com/LCAS/teaching/blob/2425-devel/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/robot_control_strategy_todo.py into your own workspace in the devcontainer.
+1. download https://github.com/LCAS/teaching/blob/2425-devel/src/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/robot_control_strategy_todo.py into your own workspace in the devcontainer.
 
 2. Start the simulation with `ros2 launch uol_tidybot tidybot.launch.py` (you may want to delete the outer wall in the simulation to have more space to drive your robot freely).
 
@@ -103,9 +103,9 @@ Now make the robot move following the above 4 control targets using the skeleton
 
 ## Task 2: continuation of last week's colour chaser (working towards assignment)
 
-Following on from last week's colour segmentation and chaser and the [example given in the lecture](https://github.com/LCAS/teaching/blob/2425-devel/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/colour_chaser.py), now implement a simple _proportional_ controller:
+Following on from last week's colour segmentation and chaser and the [example given in the lecture](https://github.com/LCAS/teaching/blob/2425-devel/src/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/colour_chaser.py), now implement a simple _proportional_ controller:
 1. As usual launch the tidybot simulation.
-1. Write a little bit of Python code to drive towards *one* of the coloured boxes. You may, in addition to your own solution from last week, take the [colour chaser](https://github.com/LCAS/teaching/blob/2425-devel/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/colour_chaser.py) robot implementation, which simply rotates the robot to line up with a coloured object, as a start.
+1. Write a little bit of Python code to drive towards *one* of the coloured boxes. You may, in addition to your own solution from last week, take the [colour chaser](https://github.com/LCAS/teaching/blob/2425-devel/src/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/colour_chaser.py) robot implementation, which simply rotates the robot to line up with a coloured object, as a start.
 1. All you need to do is to control the robot's linear and angular velocity according to the position of the detected pole. So, your robot's task is to chase after one specific colour. 
 1. Think about how you can model the situation that you drove so close that you cannot see the object any longer but you may want to continue to push it? How would you know when to stop?
 

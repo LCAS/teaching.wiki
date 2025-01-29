@@ -4,19 +4,19 @@ All software required is deployed as a *Docker image*, provided as a DevContaine
 
 *Note:* If you want to use your own device, read the "Home/Own Device Installation" below.
 
-The containerised development environment is made available as a ["DevContainer"](https://code.visualstudio.com/docs/devcontainers/containers) (no need to understand this fully, but it is an important professional software development toolkit).
+The containerised development environment is made available as a "development container" ["DevContainer"](https://code.visualstudio.com/docs/devcontainers/containers) (no need to understand this fully, but it is an important professional software development toolkit).
 The used image is heavily customised for the work within the [Lincoln Centre for Autonomous Systems (L-CAS)](http://lcas.lincoln.ac.uk/) and contains a [ROS2 Humble](https://docs.ros.org/en/humble/Installation.html) development environment with all software required for your work ready to go.
 
 You are provided with a GitHub Repository, that has the DevContainer preconfigured for you and which you should use for your own development. Please see here: https://github.com/UoL-SoCS/cmp3103-ws. Basically, you should create your own Git Repository based on this template repository. 
 
 It is a good practice to download the latest version of the Docker image of the module manually, as it will take a while (a few minutes usually). Once downloaded, it is cached locally and future uses are quick.
 
-*It's a good idea to run this command that pulls the latest version every time before starting your work as it ensures you have the latest patches available:
+*It's a good idea to run this command that pulls the latest version every week before starting your work as it ensures you have the latest patches available*
 ```bash
 docker pull lcas.lincoln.ac.uk/devcontainer/ros2-teaching:4
 ```
 
-The documentation of how you use that DevContainer can be found in https://github.com/UoL-SoCS/cmp3103-ws/blob/main/README.md.
+The documentation of how you use that development container or "DevContainer" can be found in https://github.com/UoL-SoCS/cmp3103-ws/blob/main/README.md.
 
 
 # After your work, shut everything down

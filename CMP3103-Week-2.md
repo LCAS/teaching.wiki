@@ -52,6 +52,14 @@ A quick reminder on how to start the simulation:
 1. Now consider how you could implement a behaviour that takes the robot forward if there is more than 50cm space in front of it but makes it turn to the left, if there isn’t enough space. This requires you to interpret the data from, e.g., the laser scanner and modify the Twist you publish depending on the data in the Laser scan.
 1. **optional:** When you have accomplished this, the next challenge for you is to make it go in the shape of a square of `1m` length on each side.
 
+### Task 3: Python Subscriber to implement your own roaming robot
+
+Hopefully you'll create a *Subscriber* in the previous task. Now extend this code to also create a *Subscriber* to receive input from the `/scan` topic and print our the *smallest distance found* on the screen.
+
+Once that works you are encouraged to put this together to make a simple roaming robot that usues the information from the laser scanner to actively avoid obstacles. Find out how you can structure your code based on the examples given to come up with a practical control strategy that implements an obstacle-avoiding, free roaming robot.
+
+
+
 ## Background that may help you
 
 **What to send to the robot?***

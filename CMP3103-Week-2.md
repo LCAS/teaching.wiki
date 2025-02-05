@@ -20,7 +20,7 @@ A quick reminder on how to start the simulation:
 ### Task 1: Make your robot move using the command line:
 1. Start up your simulation
 1. Run `ros2 topic list` and consider what you see. Also, try `ros2 topic echo /odom` and move in simulation using the teleop from last week. What do you see?
-1. Use `ros2 topic pub` to make the robot move! Try to develop the following command using the `[Tab]` key for auto-completion (do not directly copy the text below, as it will not work, make sure you read some of the documentation on ros2 topic commands or search this up yourself!). E.g. type `ros2 to [Tab] pub [Tab] /cm [Tab] geo [Tab] "li" [Tab]` and then use the left and right arrow keys to move the cursor to eventually get to the following:
+1. Use `ros2 topic pub` to make the robot move! Try to develop the following command using the `[Tab]` key for auto-completion (do not directly copy the text below, as it will not work, make sure you read some of the documentation on ros2 topic commands or search this up yourself!). E.g. type `ros2 to [Tab] pub [Tab] /cm [Tab] geo [Tab] "li [Tab]` and then use the left and right arrow keys to move the cursor to eventually get to the following:
 
       ```
       ros2 topic pub /cmd_vel geometry_msgs/Twist "linear:

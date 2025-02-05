@@ -58,7 +58,7 @@ Work now in your VSCode DevContainer Environment.
 ## First steps with ROS2
 1. With your simulation running, get some very basic ROS commands going: 
   1. read tutorials 1-6 ("_1.1 Beginner Level_") from [the official ROS2 tutorials](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html) as a good starting point. (BTW, You are using ROS2 *humble*). First, focus on "understanding nodes" and "understanding topics". You don't need to do the tasks, but read them.
-  1. work through the ROS2 tutorial on topics: https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html and try out the `ros2 topic list` and `ros node list` commands with your simulation running.
+  1. work through the ROS2 tutorial on topics: https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html and try out the `ros2 topic list` and `ros2 node list` commands with your simulation running.
 
 ## Main Learning Objectives for today
 * Have the simulation up and running, and being able to interact with it.

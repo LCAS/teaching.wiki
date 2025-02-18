@@ -6,7 +6,7 @@ Besides the following tasks, make sure you have caught up with all the previous 
 
 ## Task 1: Exploring Kinematics
 
-In the lecture the ["forward kinematics"](https://github.com/LCAS/teaching/blob/2425-devel/src/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/kinematics_diffdrive.py#L7-L12) and the ["inverse kinematics"](https://github.com/LCAS/teaching/blob/2425-devel/src/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/kinematics_diffdrive.py#L16-L21) for a robot with a differential drive (like we use the Limos) have been introduced. 
+In the lecture the ["kinematics"](https://github.com/LCAS/teaching/blob/2425-devel/src/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/ipynb/kinematics.ipynb) for a robot with a differential drive (like we use the Limos) have been introduced. 
 
 You already know that your robot accepts a `geometry_msgs/Twist` message on the topic `/cmd_vel` to receive motion commands. This `Twist` message defines the linear velocity and the angular velocity, which the limo driver converts into angular velocities ω using the "inverse kinematics".
 

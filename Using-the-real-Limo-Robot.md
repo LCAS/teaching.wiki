@@ -56,7 +56,8 @@ The robot uses Docker under the hood to run a ROS2 environment. Don't worry — 
 
 This container is called the 'Zenoh Container' as it makes use of a [Zenoh ROS2 Bridge](https://github.com/eclipse-zenoh/zenoh-plugin-ros2dds) which we use to connect your computer to the robot. It *bridges* 2 ROS2 systems using the Zenoh protocol.
 
-__Important Note:__ You can only connect to the robot from the Desktop Computers in the UoL Computer Labs. You cannot access it through `eduroam` or the University's VPN.
+> [!IMPORTANT]  
+> You can only connect to the robot from the Desktop Computers in the UoL Computer Labs. You cannot access it through `eduroam` or the University's VPN.
 
 On the display on the back of the Limo, you should now see a screen which tells you the state of the robot.
 

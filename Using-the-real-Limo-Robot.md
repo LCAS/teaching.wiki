@@ -21,6 +21,14 @@ You may also want to stop the wheels, you do this by pressing the power button b
 * Fill out the online form to check out the robot for your use. 
 * When you have finished using the robot, you will need to use the same form again to let us know you've finished using it!
 
+## Antennas
+* Lift up the tracks from the carrying case and find the two antennas.
+* Screw these into the top of the LIMO robot. Do not overtighten these.
+
+<img src="https://github.com/user-attachments/assets/a7bf38dd-8890-42b1-9c58-368734de9b60" alt="Finding antennas" width="600">
+
+<img src="https://github.com/user-attachments/assets/8b874e1a-40f8-41bf-b1e5-be453e036be2" alt="Attaching antennas" width="600">
+
 ## Battery
 <img src="https://github.com/user-attachments/assets/75a1f1a2-7b33-4642-a007-e9c3ea8285d5" alt="Installing battery" width="600">
 

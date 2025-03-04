@@ -127,6 +127,8 @@ We can use the graphical visualiser [RVIZ](https://github.com/ros2/rviz) to look
 Open rviz with the command:
 ```
 rviz2 -d /opt/ros/lcas/install/share/limo_description/share/rviz/model_sensors_real.rviz
+or
+rviz2 -d /opt/ros/lcas/install/limo_description/share/limo_description/rviz/model_sensors_real.rviz
 ```
 
 Now it is open you can click the the add button in the bottom left to see which topics you can add to the window.

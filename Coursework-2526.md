@@ -20,9 +20,11 @@ Here are a few quick reminders and commands you will likely use regularly:
     1. `docker pull lcas.lincoln.ac.uk/devcontainer/ros2-teaching:4`
   * Then you are ready to launch VSCode with your configured repository which you derived from the module's [template repository](https://github.com/UoL-SoCS/cmp3103-ws) during the week 1 workshop (watch the recording of it if you missed it!).
 * Simulation:
-  * You will find that the new simulation environment has some coloured horizontal "markers" on both sides (here shown for the simple simulation environment without obstacles):
-    ![Markers](image.png)
-    These markers are indicating where the coloured objects should be pushed towards _only for the complexity level 3_ (see Assessment Brief). If you don't want to implement this higher level of functionality, you must still ensure you don't confuse them with the boxes having the same colour! 
+  * You will find that the simulation environment has some coloured horizontal "markers" on both sides (here shown for the simple simulation environment without obstacles) and a red patch on the floor. These markers are indicating where the coloured objects should be pushed towards _only for the complexity level 3_ (see Assessment Brief). If you don't want to implement this higher level of functionality, you must still ensure you don't confuse them with the boxes having the same colour! 
+
+<img width="709" height="699" alt="init_env" src="https://github.com/user-attachments/assets/f3c97a35-c98f-417e-a519-851e6ddd99b8" />
+
+    
 
 ### Simulation Environments
 
@@ -31,12 +33,17 @@ For the coursework assignment, a number of different simulation worlds have been
 #### Complexity level 1
 
 * For the simple environment (no obstacles) you do this with this command: `ros2 launch uol_tidybot tidybot.launch.py`. The environment has already one single box in front of the robot to test the most basic functionality of your code
-* You should add a number of green cubes, placed randomly before starting your behaviour: 
+* You should add a number of brown cubes, placed randomly before starting your behaviour: 
 
-    `ros2 run  uol_tidybot generate_objects --ros-args -p n_objects:=10`
+    `ros2 run  uol_tidybot generate_objects --ros-args -p n_objects:=10 -p cx:=-0.7 -p  cy:=0.55 -p spread:=0.5`
   
-  This will generate 10 cubes randomly in the enironment. You can change the number with the parameter `n_objects`.
-* Remember, your job is to push all of them to _any_ wall.
+  This will generate 10 cubes on and around the red patch in the enironment. You can change the number with the parameter `n_objects`.
+* Remember, your job is to push all the cubes that are on the red patch away. You can run the command above again if there no boxes placed on the patch
+
+* The figure below illustrates an example of complexity level 1.
+
+<img width="709" height="699" alt="level1" src="https://github.com/user-attachments/assets/5ff4440e-afa0-4025-954e-1f8ec2c56561" />
+
 
 #### Complexity Level 2
 

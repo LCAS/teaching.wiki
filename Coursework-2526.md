@@ -37,7 +37,7 @@ For the coursework assignment, a number of different simulation worlds have been
 
     `ros2 run  uol_tidybot generate_objects --ros-args -p n_objects:=10 -p cx:=-0.7 -p  cy:=0.55 -p spread:=0.5`
   
-  This will generate 10 cubes on and around the red patch in the enironment. You can change the number with the parameter `n_objects`.
+  This will generate 10 cubes on and around the red patch. You can change the number with the parameter `n_objects`.
 * Remember, your job is to push all the cubes that are on the red patch away. You can run the command above again if there no boxes placed on the patch
 
 * The figure below illustrates an example of complexity level 1.
@@ -47,23 +47,21 @@ For the coursework assignment, a number of different simulation worlds have been
 
 #### Complexity Level 2
 
-* This is an extension of Level 1, so what was said there still applies in general and your solution is expected to also work in the simulation of Level 1.
-* There are 3 additional pre-defined environments for level 2, highlighting that your solution must be flexible enough to deal with different static obstacles (i.e. their position must not be assumed fixed in all setups, the walls however are always the same).
-* Your solution should work on all of them as it will be tested in one of them chosen randomly.
-* Here is how to launch the simulation environments for the three different worlds:
-  * `ros2 launch uol_tidybot tidybot.launch.py world:=level_2_1.world` looks like this:
+* This is an extension of Level 1. In this environment we will also generate objects of blue colour. The objective is to remove only blue colored objects from the red patch such that only brown cubes remain.
 
-    ![level_2_1](image-1.png)
+* You should use the following commands in order to create the environment of the complexity level 2.
 
-    Note the `world` parameter defining the world you launch.
+`ros2 launch uol_tidybot tidybot.launch.py`
 
-  * `ros2 launch uol_tidybot tidybot.launch.py world:=level_2_2.world` looks like this:
+`ros2 run uol_tidybot generate_objects --ros-args -p n_objects:=5 -p cx:=-0.7 -p  cy:=0.55 -p spread:=0.5`
 
-    ![level_2_2](image-2.png)
+`ros2 run uol_tidybot generate_objects --ros-args -p n_objects:=5 -p cx:=-0.7 -p  cy:=0.55 -p spread:=0.5 -p red:=False`
 
-  * `ros2 launch uol_tidybot tidybot.launch.py world:=level_2_3.world` looks like this:
+* Feel free to edit the papramenters of the _generate_objects_ node if necessery. The figure below illustrates an example of the complexity level 2 task:
 
-    ![level_2_3](image-3.png)
+
+<img width="709" height="699" alt="level2" src="https://github.com/user-attachments/assets/77c36f4c-1839-4d0f-8b1f-1205b2908ace" />
+
 
 #### Complexity Level 3
 

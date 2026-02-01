@@ -4,7 +4,7 @@
   * [[Week 2|CMP3103#week-2-first-steps-with-ros-programming]]
   * [[Week 3|CMP3103#week-3-computer-vision-with-ros-and-opencv]]
   * [[Week 4|CMP3103#week-4-control-and-more-programming]]
-  * Week 5: Start working towards [[Coursework 2425]]
+  * Week 5: Start working towards [[Coursework 2526]]
   * Week 6: Enhancement Week, no timetabled sessions
   * [[Week 7 and beyond|CMP3103#week-7-and-beyond-working-on-your-assignment]]
   * [[Using the real Limo Robot]]

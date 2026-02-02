@@ -65,15 +65,7 @@ For the coursework assignment, a number of different simulation worlds have been
 
 #### Complexity Level 3
 
-* This is an extension of Level 1 & 2. You will use the same simulation worlds as above, and your solution is expected to perform in any of them.
-* But in addition you will make use of the markers at the top of the 2 walls. Instead of pushing the boxes randomly towards any wall, your robot should attempt to put red boxes towards the wall with the red marker, and green boxes to the green one, respectively. (See Assessment brief for further details).
-* Hence here is how you populate the environment with boxes of red and green colours, respectively:
-  * to put e.g. 10 __green__ boxes, you can run `ros2 run  uol_tidybot generate_objects --ros-args -p red:=false -p n_objects:=10`. As before, `n_objects` can be set to the number you like, the ROS parameter `red` is a boolean, indicating if red boxes should be generated. Green is the default (`red` is `false`).
-  * consequently, this is the command to generate 10 __red__ boxes: `ros2 run  uol_tidybot generate_objects --ros-args -p red:=true -p n_objects:=10`. 
-  * There are more parameters then `n_objects` and `red` you could play with, but these 2 will do well in general. If you are really keen, you can find others documented in the source code of [`spawn_objects.py`](https://github.com/LCAS/teaching/blob/2425-devel/src/uol_tidybot/uol_tidybot/spawn_objects.py) and play with them.
-* Here a view of and example pf a full level 3 challenge of 10 red and 10 green boxes, with `rviz2` showing some sensor streams:
-  ![level 3_2_3](image-4.png)
-
+TODO
 
 ### Real Robots
 

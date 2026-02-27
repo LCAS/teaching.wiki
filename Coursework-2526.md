@@ -65,7 +65,15 @@ For the coursework assignment, a number of different simulation worlds have been
 
 #### Complexity Level 3
 
-TODO
+
+    `ros2 launch uol_tidybot tidybot.launch.py world:=level_2_1.world`
+
+
+` ros2 run  uol_tidybot generate_objects --ros-args -p n_objects:=1 -p cx:=0.7 -p  cy:=1.15 -p spread:=0.1`
+
+
+<img width="686" height="682" alt="complexity_3" src="https://github.com/user-attachments/assets/76c08cb3-6450-421e-99b4-aa4575e32f7c" />
+
 
 ### Real Robots
 

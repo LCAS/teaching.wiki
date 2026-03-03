@@ -82,7 +82,7 @@ For the coursework assignment, a number of different simulation worlds have been
 
 * You have a lot of freedom when showing your work on the real robots. 
 
-*The minimum requirement for the real robot task is to make the robot able to move within its environemnt (INB 2102) without collisions or gettin stasck.
+* The minimum requirement for the real robot task is to make the robot able to move within its environemnt (INB 2102) without collisions or gettin stasck.
 
 * You are allowed to explore how your implementation deals with different challenges, and make sure that in your short video you highlight the performance in response to the respective environment. [[Using the real Limo Robot]] is your starting point.
 

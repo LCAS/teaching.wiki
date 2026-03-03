@@ -65,8 +65,11 @@ For the coursework assignment, a number of different simulation worlds have been
 
 #### Complexity Level 3
 
+* In this complexity level you need to develop the code that enables the robot to push and place the cube on the red patch. 
 
-    `ros2 launch uol_tidybot tidybot.launch.py world:=level_2_1.world`
+* You can generate the setup for this complexity level through the following commands:
+
+`ros2 launch uol_tidybot tidybot.launch.py world:=level_2_1.world`
 
 
 ` ros2 run  uol_tidybot generate_objects --ros-args -p n_objects:=1 -p cx:=0.7 -p  cy:=1.15 -p spread:=0.1`

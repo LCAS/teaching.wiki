@@ -18,11 +18,10 @@
 7. [Part 3 — Save the Map](#part-3--save-the-map)
 8. [Part 4 — Autonomous Navigation with A\*](#part-4--autonomous-navigation-with-a)
 9. [Part 5 — Programmatic Goal Sending](#part-5--programmatic-goal-sending)
-10. [Part 6 — Waypoint Tour](#part-6--waypoint-tour)
-11. [Understanding the A\* Planner](#understanding-the-a-planner)
-12. [Exercises](#exercises)
-13. [Troubleshooting](#troubleshooting)
-14. [Dependency Reference](#dependency-reference)
+10. [Understanding the A\* Planner](#understanding-the-a-planner)
+11. [Exercises](#exercises)
+12. [Troubleshooting](#troubleshooting)
+13. [Dependency Reference](#dependency-reference)
 
 ---
 
@@ -37,7 +36,6 @@ In this workshop you will:
 | 3 | Save the finished map to disk | `nav2_map_server` |
 | 4 | Load the map and navigate autonomously using A\* | `nav2_smac_planner` |
 | 5 | Send navigation goals from Python code | `nav2_msgs/NavigateToPose` |
-| 6 | Execute a multi-waypoint tour | `nav2_msgs/NavigateThroughPoses` |
 
 ### The LIMO Robot
 
@@ -181,7 +179,6 @@ All 6 tests should pass:
 - `test_slam_params_are_mapping_mode`
 - `test_launch_files_exist`
 - `test_nav_client_importable`
-- `test_waypoint_tour_importable`
 
 ---
 
@@ -483,33 +480,6 @@ ros2 run limo_navigation astar_nav_client -- --x -1.5 --y 1.5 --yaw 1.57
 
 # Back to origin
 ros2 run limo_navigation astar_nav_client -- --x 0.0 --y 0.0 --yaw 0.0
-```
-
----
-
-## Part 6 — Waypoint Tour
-
-The waypoint tour sends multiple goals at once using `NavigateThroughPoses`.
-
-### Launch the default tour
-
-```bash
-ros2 run limo_navigation waypoint_tour
-```
-
-The robot will visit 4 corners of a 2 m square:
-1. `(2.0, 0.0)` → East
-2. `(2.0, 2.0)` → North
-3. `(0.0, 2.0)` → West
-4. `(0.0, 0.0)` → South
-
-### Custom waypoints
-
-Pass your own waypoints as a JSON array of `[x, y, yaw_degrees]` tuples:
-
-```bash
-ros2 run limo_navigation waypoint_tour \
-    "--waypoints=[[1.0,0.0,0],[1.0,1.0,90],[0.0,1.0,180]]"
 ```
 
 ---

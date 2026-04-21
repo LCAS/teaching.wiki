@@ -534,7 +534,7 @@ The `inflation_layer` expands obstacles outwards by `inflation_radius` metres, c
 
 ## Exercises
 
-### Exercise 1: Compare planners (⭐ Easy)
+### Exercise 1: Compare planners 
 
 Modify `nav2_params_astar.yaml` to switch between:
 - `nav2_smac_planner/SmacPlanner2d`  (current, A\*)
@@ -542,7 +542,7 @@ Modify `nav2_params_astar.yaml` to switch between:
 
 Rebuild and compare the planned paths in RViz2. Which planner produces smoother paths?
 
-### Exercise 2: Heuristic weight (⭐⭐ Medium)
+### Exercise 2: Heuristic weight
 
 Change `w_heuristic_cost` from `1.0` to `5.0`. Observe:
 - Does the robot still reach the goal?
@@ -551,7 +551,7 @@ Change `w_heuristic_cost` from `1.0` to `5.0`. Observe:
 
 Use `ros2 topic echo /plan` to inspect the path length.
 
-### Exercise 3: Map exploration script (⭐⭐ Medium)
+### Exercise 3: Map exploration script 
 
 Write a Python node that:
 1. Subscribes to `/map` (OccupancyGrid)
@@ -561,7 +561,7 @@ Write a Python node that:
 
 Hint: Unknown cells have value `-1` in the `OccupancyGrid.data` array.
 
-### Exercise 4: Obstacle avoidance (⭐⭐ Medium)
+### Exercise 4: Obstacle avoidance 
 
 Launch the simulation and SLAM as described in Parts 1 and 2:
 ```bash
@@ -574,7 +574,7 @@ ros2 launch limo_navigation slam_mapping.launch.py
 
 After mapping, navigate through the environment. Observe how the costmap inflation affects path planning around obstacles.
 
-### Exercise 5: Custom world (⭐⭐⭐ Hard)
+### Exercise 5: Custom world 
 
 Create a new Gazebo world file with custom obstacles (walls, boxes, cylinders). Add it to the `limo_gazebosim/worlds/` folder and launch SLAM in it.
 

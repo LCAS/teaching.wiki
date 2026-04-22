@@ -146,13 +146,6 @@ source /opt/ros/humble/setup.bash
 source /opt/ros/lcas/install/setup.bash
 ```
 
-> **Tip:** Add these lines to `~/.bashrc` so you don't need to run them every session:
-> ```bash
-> echo "source /opt/ros/humble/setup.bash"         >> ~/.bashrc
-> echo "source /opt/ros/lcas/install/setup.bash"   >> ~/.bashrc
-> echo "source ~/limo_ws/install/setup.bash"       >> ~/.bashrc
-> source ~/.bashrc
-> ```
 
 ### 3. Build the workspace
 

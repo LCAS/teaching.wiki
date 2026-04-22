@@ -1,10 +1,5 @@
 # LIMO Robot Workshop: SLAM Mapping & A\* Navigation with ROS 2
 
-> **Target audience:** Students with basic ROS 2 familiarity  
-> **ROS 2 distro:** Humble Hawksbill  
-> **Simulator:** Gazebo Classic (Gazebo 11)  
-> **Estimated time:** 3–4 hours
-
 ---
 
 ## Table of Contents

@@ -37,7 +37,11 @@ By the end of this workshop you will be able to:
 
 ## 2. Background
 
+Clone the following repository, a ROS package that contains helper functions and the node that template that you need to expand during the workshop 
 
+```bash
+git clone https://github.com/athapoly/hri_workshop
+```
 
 ### The Scene
 

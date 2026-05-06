@@ -61,6 +61,13 @@ By the end of this workshop you will be able to:
 ## 3. Prerequisites
 
 - You have completed the **human_detector** workshop (you can detect people and steer towards them with pixel-level control).
+-
+Clone the following repository, a ROS package that contains helper functions and the node that template that you need to expand during the workshop 
+
+```bash
+git clone https://github.com/athapoly/hri_workshop
+```
+
 - The `hri_workshop` package is built and sourced:
 
 ```bash

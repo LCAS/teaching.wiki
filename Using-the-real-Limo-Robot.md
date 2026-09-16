@@ -89,7 +89,7 @@ In your developer machine, go to the devcontainer running in VSCode (the one you
 1. Make sure you are **not** running the simulation when connecting to the real robot! Stop it if you have to (`[Ctrl-c]`)
 1. Open a terminal in VSCode, and start the start the bridge with the IP of your robot: 
     ```bash
-    zenoh-bridge-ros2dds -e tcp/10.82.0.XXX:7447
+    zenoh-bridge-ros2dds -e tcp/10.247.XXX.XXX:7447
     ```
      (you need to add your robot's IP again here, see above!) and keep it running. If you get an error, check the IP is correct and is for YOUR robot!
 1. run `ros2 topic list -v` in a different terminal (inside of VSCode) and you should see the relevant topics from the robot. Check which topic names are different to the simulation and which are the same.

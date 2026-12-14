@@ -28,7 +28,7 @@ The exact steps are summarised here for your convenience:
         (*Note:* You don't have to use GitHub, you can use another repository or none at all, but this is the easiest way)
     1. Pull the latest module's Docker image (to speed up subsequent steps, will take a few minutes):
         ```bash
-        docker pull lcas.lincoln.ac.uk/devcontainer/ros2-teaching:2627-devel
+        docker pull lcas.lincoln.ac.uk/devcontainer/ros2-teaching:5
         ```
 1. Start VSCode and install the "Dev Containers" extension if not already installed (it should be on the Lab PCs and usually is anyway)
 1. In VSCode, *clone* your own repository you create before.    

@@ -13,7 +13,7 @@ It is a good practice to download the latest version of the Docker image of the 
 
 *It's a good idea to run this command that pulls the latest version every week before starting your work as it ensures you have the latest patches available*
 ```bash
-docker pull lcas.lincoln.ac.uk/devcontainer/ros2-teaching:2627-devel
+docker pull lcas.lincoln.ac.uk/devcontainer/ros2-teaching:5
 ```
 
 The documentation of how you use that development container or "DevContainer" can be found in https://github.com/UoL-SoCS/cmp3103-ws/blob/main/README.md.
@@ -65,7 +65,7 @@ docker run --rm hello-world
 
 Now try if you can pull the module's Docker image (this will take a while as the image is a few Gbytes):
 ```bash
-docker pull lcas.lincoln.ac.uk/devcontainer/ros2-teaching:2627-devel
+docker pull lcas.lincoln.ac.uk/devcontainer/ros2-teaching:5
 ```
 
 (You might notice that we run our own Docker Image Registry at `lcas.lincolnac.uk`.)

@@ -11,7 +11,7 @@ A good start is to look at the official ROS2 on how to create and use launch fil
 * [Integrating launch files into ROS 2 packages](https://docs.ros.org/en/humble/Tutorials/Intermediate/Launch/Launch-system.html)
 * Another useful resource is [Mike Ferguson's ROS2 Cookbook](https://github.com/mikeferguson/ros2_cookbook).
 
-## Example the turtlebot object search launch file, [object-search-1.launch.py](https://github.com/LCAS/teaching/blob/lcas_humble/uol_turtlebot_simulator/launch/object-search-1.launch.py)
+## Example the turtlebot object search launch file, [object-search-1.launch.py](https://github.com/LCAS/teaching/blob/2627-devel/src/uol_tidybot/launch/tidybot.launch.py)
 
 The launch files for the turtlebot simulator in this module are written in python and follow the standard python style of importing modules and defining  functions.
 

@@ -137,4 +137,6 @@ Now it is open you can click the the add button in the bottom left to see which 
 
 You should play around with it and see what you can do!
 
+# Robot driving licence
 
+*Placeholder:* The procedure for borrowing a robot will be published here.

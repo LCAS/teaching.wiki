@@ -1,3 +1,5 @@
+*Session 2, Thursday 11 February 2027*
+
 # Week 2: First steps with ROS Programming
   * [Preparation](#preparation)
   * [Mini Tasks of week 2:](#mini-tasks-of-week-2)

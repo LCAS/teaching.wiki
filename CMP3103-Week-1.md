@@ -1,7 +1,9 @@
+*Session 1, Thursday 4 February 2027*
+
 # Some general recommendations and rules for the workshop engagement
 
 1. **Be active, seek support**: both within your team of peers and the delivery team. We are here to help you. If you don't ask, we don't know what you may be struggling with! Also, use the MS team's channel pro-actively!
-1. **Keep notes and code**: Everything that you got working, you want to make sure you can find again. Keep a log of the command lines that you use regularly, put them in a text file that you store online and have always at hand, etc. Best practice is to keep all your code at the end of the session in a code repository (GitHub, GitLab, bitbucket, you name it) so that you can just check it out at another location/PC or even at home at any time needed. You will find that we share all relevant code fragments also on GitHub with you (https://github.com/LCAS/teaching/tree/2425-devel/src/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments). You are *strongly encouraged* to base your work on the provided GitHub Repository https://github.com/UoL-SoCS/cmp3103-ws (see its [`README.md`](https://github.com/UoL-SoCS/cmp3103-ws/blob/main/README.md)).
+1. **Keep notes and code**: Everything that you got working, you want to make sure you can find again. Keep a log of the command lines that you use regularly, put them in a text file that you store online and have always at hand, etc. Best practice is to keep all your code at the end of the session in a code repository (GitHub, GitLab, bitbucket, you name it) so that you can just check it out at another location/PC or even at home at any time needed. You will find that we share all relevant code fragments also on GitHub with you (https://github.com/LCAS/teaching/tree/2627-devel/src/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments). You are *strongly encouraged* to base your work on the provided GitHub Repository https://github.com/UoL-SoCS/cmp3103-ws (see its [`README.md`](https://github.com/UoL-SoCS/cmp3103-ws/blob/main/README.md)).
 Be an actual computer scientist/software developer and don't put code or command line notes in Word or Google Docs, etc! Simply, don't ;-)
 1. **If things are not working immediately, don't give up**: Seek help, and once it works, make sure you make a note of what you did to make it work. There are no stupid questions! But asking the same thing again and again because you didn't write it down is a bit stupid ;-)
 1. **Google for yourself**: We are working with Python in ROS2. This is probably the most widely used combination for doing robotics these days. There is a huge community out there that have answered most questions already. As level 3 students you are expected to be able to solve problems and seek solutions yourself. You will always find us very willing to help you, but isn't it much more rewarding to find a solution yourself?
@@ -26,7 +28,7 @@ The exact steps are summarised here for your convenience:
         (*Note:* You don't have to use GitHub, you can use another repository or none at all, but this is the easiest way)
     1. Pull the latest module's Docker image (to speed up subsequent steps, will take a few minutes):
         ```bash
-        docker pull lcas.lincoln.ac.uk/devcontainer/ros2-teaching:4
+        docker pull lcas.lincoln.ac.uk/devcontainer/ros2-teaching:2627-devel
         ```
 1. Start VSCode and install the "Dev Containers" extension if not already installed (it should be on the Lab PCs and usually is anyway)
 1. In VSCode, *clone* your own repository you create before.    

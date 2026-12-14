@@ -1,3 +1,5 @@
+This page describes the 2025/26 coursework and is kept for reference. The 2026/27 coursework is described on [[Coursework 2627]].
+
 # Coursework Assignment 25/26
 
 Read the **Assessment Item 1 Coursework page on Blackboard**! Make sure you read the assignment brief and CRG and understand it. Make sure you also understand the 3 different complexity levels. Focus on making a good solution for the simple level first! Ask the module team if anything is unclear!

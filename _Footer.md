@@ -1,1 +1,1 @@
-Copyright by [Lincoln Centre for Autonomous Systems](http://lcas.lincoln.ac.uk)
+Copyright by [Lincoln Centre for Autonomous Systems](http://lcas.lincoln.ac.uk). CMP3103 is delivered by the module team; coursework details are on Blackboard.
